@@ -33,33 +33,42 @@ First-year **B.Tech Computer Science & Engineering** student at **ITM Skills Uni
 
 ### Featured Projects
 
-<div align="center">
-  <a href="https://github.com/Kaustubh0316/MY-AI-TOOL">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Kaustubh0316&repo=MY-AI-TOOL&bg_color=151412&title_color=F0E3CC&text_color=B9A17B&icon_color=1D4ED8&border_color=2A2824" alt="DeckPilot Repository" />
-  </a>
-  <a href="https://github.com/Kaustubh0316/Kaustubh0316">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Kaustubh0316&repo=Kaustubh0316&bg_color=151412&title_color=F0E3CC&text_color=B9A17B&icon_color=1D4ED8&border_color=2A2824" alt="GitHub Profile Config" />
-  </a>
-</div>
-
-<br />
-
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>Bay of Bengal 3D Ocean Visualizer (SIH)</h4>
-      <p>Interactive web-based 3D oceanographic visualization platform mapping physical, chemical, contamination, and biological marine datasets.</p>
+      <h3><a href="https://github.com/Kaustubh0316/MY-AI-TOOL">DeckPilot</a></h3>
+      <p>AI-powered presentation assistant that transforms rough ideas into structured slide outlines, polished slide copy, and presenter speaker notes.</p>
       <p>
-        <img src="https://img.shields.io/badge/3D_Visualization-151412?style=flat-square" />
-        <img src="https://img.shields.io/badge/Data_Science-151412?style=flat-square" />
+        <img src="https://img.shields.io/badge/Applied_AI-151412?style=flat-square" />
+        <img src="https://img.shields.io/badge/Prompt_Engineering-151412?style=flat-square" />
+        <img src="https://img.shields.io/badge/Full--Stack_Web-151412?style=flat-square" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>Developer Portfolio & Web Animations</h4>
-      <p>Minimalist personal developer portfolio built with smooth scroll interactions, modern web motion, and high-contrast dark typography.</p>
+      <h3><a href="https://github.com/Kaustubh0316/Kaustubh0316">GitHub Profile Architecture</a></h3>
+      <p>Custom-engineered developer profile showcasing real-time repository telemetry, contribution streaks, and high-contrast visual hierarchy.</p>
       <p>
-        <img src="https://img.shields.io/badge/Frontend-151412?style=flat-square" />
-        <img src="https://img.shields.io/badge/UI_Architecture-151412?style=flat-square" />
+        <img src="https://img.shields.io/badge/Markdown-151412?style=flat-square" />
+        <img src="https://img.shields.io/badge/SVG_Telemetry-151412?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Bay of Bengal 3D Ocean Visualizer</h3>
+      <p>Interactive web-based 3D oceanographic visualization platform built for Smart India Hackathon (SIH), mapping physical, chemical, and biological marine datasets.</p>
+      <p>
+        <img src="https://img.shields.io/badge/3D_Visualization-151412?style=flat-square" />
+        <img src="https://img.shields.io/badge/Data_Analytics-151412?style=flat-square" />
+        <img src="https://img.shields.io/badge/SIH_Project-151412?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Developer Portfolio & Web Motion</h3>
+      <p>Minimalist personal developer portfolio built with smooth scroll interactions, modern web animations, and high-contrast dark UI principles.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML%2FCSS%2FJS-151412?style=flat-square" />
+        <img src="https://img.shields.io/badge/UI%2FUX-151412?style=flat-square" />
       </p>
     </td>
   </tr>
@@ -82,17 +91,11 @@ First-year **B.Tech Computer Science & Engineering** student at **ITM Skills Uni
 
 ---
 
-### GitHub Analytics & Milestones
+### GitHub Analytics & Streak
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Kaustubh0316&theme=onedark&no-frame=true&no-bg=true&margin-w=12&column=6" alt="GitHub Trophies" />
-</div>
-
-<br />
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Kaustubh0316&show_icons=true&include_all_commits=true&count_private=true&bg_color=151412&title_color=F0E3CC&text_color=B9A17B&icon_color=1D4ED8&border_color=2A2824" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaustubh0316&layout=compact&bg_color=151412&title_color=F0E3CC&text_color=B9A17B&border_color=2A2824" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=Kaustubh0316&show_icons=true&include_all_commits=true&count_private=true&bg_color=151412&title_color=F0E3CC&text_color=B9A17B&icon_color=1D4ED8&border_color=2A2824" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Kaustubh0316&layout=compact&bg_color=151412&title_color=F0E3CC&text_color=B9A17B&border_color=2A2824" alt="Top Languages" />
 </div>
 
 <br />
@@ -103,8 +106,8 @@ First-year **B.Tech Computer Science & Engineering** student at **ITM Skills Uni
 
 ---
 
-### Commit Activity Graph
+### Contribution Activity Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kaustubh0316&bg_color=151412&color=B9A17B&line=1D4ED8&point=F0E3CC&area=true&area_color=1D4ED8&hide_border=false&border_color=2A2824" width="100%" alt="GitHub Commit Graph" />
+  <img src="https://ghchart.rshah.org/1D4ED8/Kaustubh0316" width="100%" alt="GitHub Contribution Chart" />
 </div>
