@@ -1,30 +1,110 @@
-<h1 align="center">Hi 👋, I'm Kaustubh Chamankar</h1>
-<h3 align="center">B.Tech CSE Student | AI Product Builder | Software Developer</h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:112240,100:1D4ED8&height=210&section=header&text=Kaustubh%20Chamankar&fontSize=44&fontColor=F0E3CC&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%7C%20AI%20Product%20Builder%20%7C%20Software%20Developer&descAlignY=58&descSize=16" width="100%" />
+</div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kaustubh0316&label=Profile%20views&color=0e75b6&style=flat" alt="kaustubh0316" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kaustubh0316" alt="kaustubh0316" /></a> </p>
-
-- 🔭 I’m currently working onan AI-powered presentation assistant that generates slide structures and speaker notes. [DeckPilot](https://github.com/Kaustubh0316/MY-AI-TOOL)
-
-- 👨‍💻 All of my projects are available at [https://kaustubh0316.vercel.app/#top](https://kaustubh0316.vercel.app/#top)
-
-- 📫 How to reach me **kaustubhchamankar16@gmail.com**
-
-- 📄 Know about my experiences [/Users/kaustubhchamankar/Downloads/Kaustubh Chamankar Resume-2.pdf](/Users/kaustubhchamankar/Downloads/Kaustubh Chamankar Resume-2.pdf)
-
-- ⚡ Fun fact **I think I am good at what I do.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/kaustubhchamankar/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/kaustubhchamankar/" height="30" width="40" /></a>
+<p align="center">
+  <a href="mailto:btech2026.kaustubhc@isu.ac.in">
+    <img src="https://img.shields.io/badge/Email-btech2026.kaustubhc%40isu.ac.in-151412?style=for-the-badge&logo=gmail&logoColor=F0E3CC" alt="Email" />
+  </a>
+  <a href="https://github.com/Kaustubh0316">
+    <img src="https://img.shields.io/badge/GitHub-Kaustubh0316-151412?style=for-the-badge&logo=github&logoColor=F0E3CC" alt="GitHub" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Kaustubh0316&label=Profile%20Views&color=1D4ED8&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FKaustubh0316&query=%24.public_repos&label=Total%20Repos&color=1D4ED8&style=flat-square&logo=github&logoColor=F0E3CC" alt="Total Public Repos" />
+  <img src="https://img.shields.io/github/stars/Kaustubh0316?affiliations=OWNER%2CCOLLABORATOR&label=Total%20Stars&color=B9A17B&style=flat-square&logo=github&logoColor=151412" alt="Total Stars" />
+  <img src="https://img.shields.io/github/followers/Kaustubh0316?label=Followers&color=151412&style=flat-square&logo=github&logoColor=F0E3CC" alt="Followers" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kaustubh0316&show_icons=true&locale=en&layout=compact" alt="kaustubh0316" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kaustubh0316&show_icons=true&locale=en" alt="kaustubh0316" /></p>
+### About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kaustubh0316&" alt="kaustubh0316" /></p>
+First-year **B.Tech Computer Science & Engineering** student at **ITM Skills University (School of FutureTech)** and inducted member of the **Research & Development (R&D) Club**. Focused on applied artificial intelligence, prompt engineering, and building full-stack web products from initial architecture to deployment.
+
+- **Flagship Build:** Developing **DeckPilot**, an AI presentation assistant that transforms rough topics into structured slide outlines, clean copy, and speaker notes.
+- **Ventures & Strategy:** Co-architecting **RIKA** (an agritech and heritage-beverage supply chain venture) and **FreshLoop** (a hyperlocal circular produce model).
+- **R&D Leadership:** Designing student technical exhibitions, failure-pitch competitions, and beginner workshops across AI, Web3, and Cybersecurity.
+- **Certification:** Microsoft Certified — *Get Ready to Work with Microsoft Copilot*.
+
+---
+
+### Featured Projects
+
+<div align="center">
+  <a href="https://github.com/Kaustubh0316/MY-AI-TOOL">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Kaustubh0316&repo=MY-AI-TOOL&bg_color=151412&title_color=F0E3CC&text_color=B9A17B&icon_color=1D4ED8&border_color=2A2824" alt="DeckPilot Repository" />
+  </a>
+  <a href="https://github.com/Kaustubh0316/Kaustubh0316">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Kaustubh0316&repo=Kaustubh0316&bg_color=151412&title_color=F0E3CC&text_color=B9A17B&icon_color=1D4ED8&border_color=2A2824" alt="GitHub Profile Config" />
+  </a>
+</div>
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Bay of Bengal 3D Ocean Visualizer (SIH)</h4>
+      <p>Interactive web-based 3D oceanographic visualization platform mapping physical, chemical, contamination, and biological marine datasets.</p>
+      <p>
+        <img src="https://img.shields.io/badge/3D_Visualization-151412?style=flat-square" />
+        <img src="https://img.shields.io/badge/Data_Science-151412?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Developer Portfolio & Web Animations</h4>
+      <p>Minimalist personal developer portfolio built with smooth scroll interactions, modern web motion, and high-contrast dark typography.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Frontend-151412?style=flat-square" />
+        <img src="https://img.shields.io/badge/UI_Architecture-151412?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Tech Stack & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Python-151412?style=for-the-badge&logo=python&logoColor=F0E3CC" />
+  <img src="https://img.shields.io/badge/JavaScript-151412?style=for-the-badge&logo=javascript&logoColor=F0E3CC" />
+  <img src="https://img.shields.io/badge/HTML5-151412?style=for-the-badge&logo=html5&logoColor=F0E3CC" />
+  <img src="https://img.shields.io/badge/CSS3-151412?style=for-the-badge&logo=css3&logoColor=F0E3CC" />
+  <img src="https://img.shields.io/badge/Git-151412?style=for-the-badge&logo=git&logoColor=F0E3CC" />
+  <img src="https://img.shields.io/badge/GitHub-151412?style=for-the-badge&logo=github&logoColor=F0E3CC" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-151412?style=for-the-badge&logo=openai&logoColor=F0E3CC" />
+  <img src="https://img.shields.io/badge/Markdown-151412?style=for-the-badge&logo=markdown&logoColor=F0E3CC" />
+</p>
+
+---
+
+### GitHub Analytics & Milestones
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Kaustubh0316&theme=onedark&no-frame=true&no-bg=true&margin-w=12&column=6" alt="GitHub Trophies" />
+</div>
+
+<br />
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Kaustubh0316&show_icons=true&include_all_commits=true&count_private=true&bg_color=151412&title_color=F0E3CC&text_color=B9A17B&icon_color=1D4ED8&border_color=2A2824" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaustubh0316&layout=compact&bg_color=151412&title_color=F0E3CC&text_color=B9A17B&border_color=2A2824" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Kaustubh0316&theme=dark&background=151412&border=2A2824&stroke=2A2824&ring=1D4ED8&fire=1D4ED8&currStreakNum=F0E3CC&sideNums=F0E3CC&currStreakLabel=B9A17B&sideLabels=B9A17B&dates=8A795D" alt="GitHub Contribution Streak" />
+</div>
+
+---
+
+### Commit Activity Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kaustubh0316&bg_color=151412&color=B9A17B&line=1D4ED8&point=F0E3CC&area=true&area_color=1D4ED8&hide_border=false&border_color=2A2824" width="100%" alt="GitHub Commit Graph" />
+</div>
