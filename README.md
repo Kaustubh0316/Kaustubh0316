@@ -1,47 +1,49 @@
-Kaustubh Chamankar
+[Uploading README-2.md…]()
+::: {align="center"}
+# Hi, I'm Kaustubh 👋
 
-First-Year B.Tech CSE Student (Tim Cook Cohort) · Applied AI & Web Prototyping · R&D Club Member
+**CSE Student \| Aspiring AI/ML Engineer**
 
-Building practical AI tools, presentation workflows, and clean web prototypes while exploring engineering fundamentals across computer science, mathematics, and electronics.
+I enjoy learning how technology works, building useful projects,\
+and exploring the possibilities of Artificial Intelligence.
 
-About Me
+[Portfolio](https://kaustubh0316.vercel.app) ·
+[LinkedIn](https://www.linkedin.com/in/kaustubhchamankar) ·
+[GitHub](https://github.com/Kaustubh0316)
+:::
 
-Academic Track: B.Tech in Computer Science & Engineering at ITM Skills University (School of FutureTech) · Roll No. 150096726022.
+------------------------------------------------------------------------
 
-Community & Leadership: Active member of the Research & Development (R&D) Club at ITM Skills University, contributing to industry outreach, member onboarding, and student research and tech events.
+### About Me
 
-Approach & Mindset: Focused on understanding core logic step by step, iterating across AI workflows, and keeping interfaces clean, readable, and uncluttered.
+-   🎓 Computer Science and Engineering student at ITM Skills University
+-   🤖 Exploring AI, Machine Learning, and Generative AI
+-   💻 Learning software and web development
+-   🔬 Interested in Research & Development
+-   🌱 Always learning and building something new
 
-Current Focus: Deepening Python and web development fundamentals while building practical AI-assisted tools.
+### Skills
 
-Featured Work & Initiatives
+**Languages:** Python, HTML, CSS, JavaScript\
+**Tools:** Git, GitHub, VS Code\
+**Exploring:** AI/ML, API integration, backend development
 
-DeckPilot (Kaustubh0316/MY-AI-TOOL): An AI-powered presentation assistant web app designed to streamline slide structuring, content drafting, and speaker notes generation.
+### Featured Projects
 
-Research & Campus Events: Collaborated with team The Lucky Sock to secure 3rd place in the Research Got Latent (RGL) finale; actively helping organize campus tech initiatives like TECHVERSE.
+**[DeckPilot AI](https://github.com/Kaustubh0316)**\
+An AI-powered presentation assistant to help create, edit, customize,
+and export presentations.
 
-Venture & Product Exploration: Developing early-stage product and business concepts—including RIKA and FreshLoop—with an emphasis on structured workflows and clear value propositions.
+**[CascadeGuard](https://github.com/Kaustubh0316)**\
+A research concept exploring selective error detection in multi-step AI
+reasoning.
 
-Skills & Focus Areas
+**[Currency Converter](https://github.com/Kaustubh0316)**\
+A simple web application that converts currencies using live
+exchange-rate data.
 
-Programming & Core CS: Python, HTML/CSS/JavaScript web prototyping, exception handling, and foundational engineering mathematics and electronics.
+------------------------------------------------------------------------
 
-AI & Prompt Engineering: Applied AI workflows, structured prompt design, and hands-on experience with GitHub Copilot, Microsoft Copilot, and Google Cloud LLM fundamentals.
-
-Design & Execution: Minimalist layout structure, presentation design, event coordination, and cross-team collaboration.
-
-Certifications & Continuous Learning
-
-AI & Cloud: Google Cloud Introduction to Large Language Models, GitHub Copilot Fundamentals, Microsoft Copilot Productivity.
-
-Web & Engineering Foundations: Web Development & Circuit/Electronics coursework (Cursa).
-
-Connect With Me
-
-Primary GitHub: github.com/Kaustubh0316
-
-Secondary GitHub: github.com/kaustubhchamankar16-pixel
-
-Email: btech2026.kaustubhc@isu.ac.in
-
-"Keep it clean, understand the logic, and build things that work."
+::: {align="center"}
+*Learning, building, and improving one project at a time.*
+:::
