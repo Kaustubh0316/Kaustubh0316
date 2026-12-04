@@ -1,49 +1,30 @@
-[Uploading README-2.md…]()
-::: {align="center"}
-# Hi, I'm Kaustubh 👋
+<h1 align="center">Hi 👋, I'm Kaustubh Chamankar</h1>
+<h3 align="center">B.Tech CSE Student | AI Product Builder | Software Developer</h3>
 
-**CSE Student \| Aspiring AI/ML Engineer**
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=kaustubh0316&label=Profile%20views&color=0e75b6&style=flat" alt="kaustubh0316" /> </p>
 
-I enjoy learning how technology works, building useful projects,\
-and exploring the possibilities of Artificial Intelligence.
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kaustubh0316" alt="kaustubh0316" /></a> </p>
 
-[Portfolio](https://kaustubh0316.vercel.app) ·
-[LinkedIn](https://www.linkedin.com/in/kaustubhchamankar) ·
-[GitHub](https://github.com/Kaustubh0316)
-:::
+- 🔭 I’m currently working onan AI-powered presentation assistant that generates slide structures and speaker notes. [DeckPilot](https://github.com/Kaustubh0316/MY-AI-TOOL)
 
-------------------------------------------------------------------------
+- 👨‍💻 All of my projects are available at [https://kaustubh0316.vercel.app/#top](https://kaustubh0316.vercel.app/#top)
 
-### About Me
+- 📫 How to reach me **kaustubhchamankar16@gmail.com**
 
--   🎓 Computer Science and Engineering student at ITM Skills University
--   🤖 Exploring AI, Machine Learning, and Generative AI
--   💻 Learning software and web development
--   🔬 Interested in Research & Development
--   🌱 Always learning and building something new
+- 📄 Know about my experiences [/Users/kaustubhchamankar/Downloads/Kaustubh Chamankar Resume-2.pdf](/Users/kaustubhchamankar/Downloads/Kaustubh Chamankar Resume-2.pdf)
 
-### Skills
+- ⚡ Fun fact **I think I am good at what I do.**
 
-**Languages:** Python, HTML, CSS, JavaScript\
-**Tools:** Git, GitHub, VS Code\
-**Exploring:** AI/ML, API integration, backend development
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/kaustubhchamankar/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/kaustubhchamankar/" height="30" width="40" /></a>
+</p>
 
-### Featured Projects
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
 
-**[DeckPilot AI](https://github.com/Kaustubh0316)**\
-An AI-powered presentation assistant to help create, edit, customize,
-and export presentations.
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kaustubh0316&show_icons=true&locale=en&layout=compact" alt="kaustubh0316" /></p>
 
-**[CascadeGuard](https://github.com/Kaustubh0316)**\
-A research concept exploring selective error detection in multi-step AI
-reasoning.
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kaustubh0316&show_icons=true&locale=en" alt="kaustubh0316" /></p>
 
-**[Currency Converter](https://github.com/Kaustubh0316)**\
-A simple web application that converts currencies using live
-exchange-rate data.
-
-------------------------------------------------------------------------
-
-::: {align="center"}
-*Learning, building, and improving one project at a time.*
-:::
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kaustubh0316&" alt="kaustubh0316" /></p>
